@@ -11,7 +11,7 @@ public/photos/<set>/thumb/<name>.webp   长边 480px （地图照片堆、缩略
 | --- | --- | --- |
 | `hero` | `photo/首页` | 首屏堆叠相册（全部照片） |
 | `daily` | `photo/未冲洗的日常` | 「未冲洗的日常」6 格照片墙 |
-| `mingguang` `wuhu` `huainan` `xuzhou` `yangzhou` `nanjing` `luoyang` | `photo/<城市>` | 旅行页，每次打开页面随机抽 3 张 |
+| `mingguang` `wuhu` `huainan` `xuzhou` `yangzhou` `nanjing` `luoyang` | `photo/<城市>` | 旅行页，每次打开页面随机抽 3 张；文件名就是图片标题，便于按标题替换 |
 | `heart` | `photo/` 根目录 | 相册标题旁像素爱心点开的「心形回忆星图」 |
 
 原图不要放进这个目录（HEIC 浏览器大多不认，4–8 MB 的 JPG 也太重）。换照片的流程：
